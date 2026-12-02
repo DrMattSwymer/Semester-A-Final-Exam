@@ -1,0 +1,16 @@
+HOME LISTING PHOTOS
+Place landscape JPG photographs here. Recommended 1200 x 800 or larger.
+Use one representative exterior or interior photograph for each listing. The same photograph is enlarged after closing.
+
+Suburban dream  -> suburban.jpg  (ordinary 3-bedroom suburban house with yard/garage)
+Country trailer -> trailer.jpg   (manufactured home on its own rural parcel)
+City loft       -> loft.jpg      (urban loft interior, large windows/open living space)
+Modern luxury   -> luxury.jpg    (large contemporary home, ideally with pool)
+Log cabin       -> cabin.jpg     (wooded cabin with porch)
+Beach cottage   -> cottage.jpg   (modest coastal cottage)
+Dense condo     -> condo.jpg     (condominium building or unit interior)
+Grandma's place -> grandma.jpg   (older comfortable house, dated decor or modest exterior)
+
+Prices are randomized to the student's housing budget; the photo does not set the price.
+The agent's office, SUV scene and closing-table image are already included.
+Until photographs are supplied, cards display a neutral house-name panel.

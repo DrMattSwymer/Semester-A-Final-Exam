@@ -1,0 +1,19 @@
+USED-CAR PHOTOS TO ADD
+
+Place ten JPG photographs in this folder. Exact lowercase filenames below are used by the app. A landscape photo (ideally at least 900 x 600 pixels) showing the full car from the front/side works well. Any color is fine. Body style should match; avoid text/watermarks when you have a usable alternative. Use images you have permission to use for the class.
+
+Year  Make        Model/body                         Exact filename
+2006  Toyota      Corolla sedan                      2006-toyota-corolla.jpg
+2007  Ford        Focus sedan                        2007-ford-focus.jpg
+2008  Chevrolet   Cobalt sedan                       2008-chevrolet-cobalt.jpg
+2009  Hyundai     Elantra sedan                      2009-hyundai-elantra.jpg
+2010  Honda       Civic sedan                        2010-honda-civic.jpg
+2011  Ford        Escape SUV                         2011-ford-escape.jpg
+2012  Mazda       Mazda3 hatchback                   2012-mazda-mazda3-hatchback.jpg
+2013  Toyota      Sienna minivan                     2013-toyota-sienna.jpg
+2014  Ford        F-150 four-door crew cab pickup    2014-ford-f150-crew-cab.jpg
+2017  Subaru      Outback wagon/crossover            2017-subaru-outback.jpg
+
+The year/make/model/body combinations remain fixed so photos keep matching. Inventory order, prices, mileage, owner counts, history details, VINs, and test-drive findings are seeded per student and remain stable within that attempt. Photos are optional during preview; missing photos display a labeled neutral panel, not a broken-image symbol.
+
+Upload this folder beneath assets along with the HTML and other assets. No code edits are needed to add the photos. Reload the app after adding them.

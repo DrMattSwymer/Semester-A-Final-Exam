@@ -1,0 +1,18 @@
+NEW VEHICLE PHOTO GUIDE
+Put these landscape JPG files in assets/vehicles/ beside this guide.
+Recommended: 900 x 600 or larger, exterior three-quarter view, any color, correct body style.
+The displayed year starts with the current calendar year. Filenames intentionally do not include a year.
+For the current version, look for 2026 vehicles. A nearby trim is fine if the body style matches.
+
+Hyundai Elantra SE sedan            new-elantra.jpg
+Toyota Corolla LE sedan            new-corolla.jpg
+Honda Civic LX sedan               new-civic.jpg
+Mazda Mazda3 Select Sport hatchback new-mazda3.jpg
+Toyota Camry LE hybrid sedan       new-camry.jpg
+Hyundai Tucson SE SUV              new-tucson.jpg
+Honda CR-V LX SUV                  new-crv.jpg
+Subaru Outback Premium crossover   new-outback.jpg
+Toyota Sienna LE hybrid minivan    new-sienna.jpg
+Ford F-150 XLT crew cab pickup     new-f150.jpg
+
+The main scene and finance-office backgrounds are already included. Missing car photos display a neutral vehicle-name panel; the activity works without them. Check photo/model-year compatibility when reusing next year. New prices are seeded scenario quotes, not live inventory.
